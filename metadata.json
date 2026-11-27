@@ -1,0 +1,6 @@
+{
+  "name": "Sam Beauty Salon",
+  "description": "Minimalist luxury beauty salon in Taxila, Pakistan offering bridal and party makeup, hair styling, facials, skincare, and personalized grooming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
